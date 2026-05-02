@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>TRP SOLUTIONS PVT.LTD</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background-color: #0b3d91;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            background-color: #062f6b;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        section {
+            padding: 40px;
+            background-color: white;
+            margin: 20px;
+            border-radius: 8px;
+        }
+        h2 {
+            color: #0b3d91;
+        }
+        ul {
+            line-height: 1.8;
+        }
+        .services-box {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .service {
+            background: #eef2f7;
+            padding: 20px;
+            border-radius: 8px;
+        }
+        /* TEAM SECTION */
+        .team-container {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+        .team-member {
+            text-align: center;
+        }
+        .team-member img {
+            width: 200px;
+            border-radius: 10px;
+        }
+        .team-member p {
+            margin-top: 10px;
+            font-weight: bold;
+        }
+        footer {
+            text-align: center;
+            padding: 15px;
+            background-color: #0b3d91;
+            color: white;
+        }
+</style>
+</head>
+<body>
+<header>
+<h1>TRP Solutions PVT.LTD</h1>
+<p>Mechanical Engineering | Automation | Commercial Services</p>
+</header>
+<nav>
+<a href="#about">About Us</a>
+<a href="#mission">Mission & Vision</a>
+<a href="#services">Services</a>
+<a href="#team">Our Team</a>
+<a href="#contact">Contact</a>
+</nav>
+<section id="about">
+<h2>About Us</h2>
+<p>
+        We are a mechanical engineering and automation-based company providing
+        industrial automation solutions, machine retrofitting, material supply,
+        brokerage services, and professional organization services for events,
+        tours, and TRP-related activities.
+</p>
+</section>
+
+<!-- TEAM SECTION -->
+<section id="team">
+<h2>Our Team</h2>
+<div class="team-container">
+<div class="team-card">
+<img src="https://cdn.corenexis.com/files/c/1859876720.jpg" alt="Harish Photo">
+<h3>JAY S. YADAV</h3>
+<p>FOUNDER & CEO</p>
+</div>
+<style>
+.team-card {
+    background: #ffffff;
+    width: 240px;              /* card width */
+    padding: 15px;
+    margin: 20px auto;         /* center card */
+    text-align: center;        /* center text */
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+ 
+/* IMAGE SIZE REDUCED */
+.team-card img {
+    width: 110px;              /* reduce photo size */
+    height: 130px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 2px solid #0b3d91;
+    display: block;
+    margin: 0 auto 10px;       /* center image */
+}
+ 
+/* NAME CENTER */
+.team-card h3 {
+    margin: 5px 0;
+    font-size: 16px;           /* smaller name */
+    color: #0b3d91;
+}
+ 
+/* DESIGNATION CENTER */
+.team-card p {
+    margin: 0;
+    font-size: 13px;
+    color: #555;
+}
+ 
+</style>
+ 
+<div class="team-card">
+<img src="https://cdn.corenexis.com/files/c/1274663720.jpg" alt="Harish Photo">
+<h3>HARISH A. NALAVADE</h3>
+<p>MANAGING DIRECTOR</p>
+</div>
+<style>
+.team-card {
+    background: #ffffff;
+    width: 240px;              /* card width */
+    padding: 15px;
+    margin: 20px auto;         /* center card */
+    text-align: center;        /* center text */
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+ 
+/* IMAGE SIZE REDUCED */
+.team-card img {
+    width: 110px;              /* reduce photo size */
+    height: 130px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 2px solid #0b3d91;
+    display: block;
+    margin: 0 auto 10px;       /* center image */
+}
+ 
+/* NAME CENTER */
+.team-card h3 {
+    margin: 5px 0;
+    font-size: 16px;           /* smaller name */
+    color: #0b3d91;
+}
+ 
+/* DESIGNATION CENTER */
+.team-card p {
+    margin: 0;
+    font-size: 13px;
+    color: #555;
+}
+ 
+</style>
+ 
+
+</div>
+</section>
+
+
+
+
+
+<section id="mission">
+<h2>Our Mission</h2>
+<p>
+        To provide reliable engineering, automation, and commercial support services by delivering efficient machine automation, quality materials, and professional coordination solutions that add measurable value to our clients’ businesses.
+</p>
+<h2>Our Vision</h2>
+<p>
+        To become a trusted partner across industries by integrating mechanical engineering, automation, and service solutions, and to grow into a well-recognized organization known for quality, integrity, and long-term partnerships.
+</p>
+</section>
+<section id="services">
+<h2>Our Services</h2>
+<div class="services-box">
+<div class="service">
+<h3>Industrial Automation</h3>
+<ul>
+<li>Automation design & installation</li>
+<li>PLC & control panel solutions</li>
+<li>Machine automation & retrofitting</li>
+</ul>
+</div>
+<div class="service">
+<h3>Machine Retrofitting</h3>
+<ul>
+<li>Old machine modernization</li>
+<li>Productivity & safety improvement</li>
+<li>Cost-effective automation upgrades</li>
+</ul>
+</div>
+<div class="service">
+<h3>Material Supply</h3>
+<ul>
+<li>Industrial & engineering materials</li>
+<li>Automation components</li>
+<li>As per customer specification</li>
+</ul>
+</div>
+<div class="service">
+<h3>Brokerage Services</h3>
+<ul>
+<li>Industrial & commercial brokerage</li>
+<li>Client-party coordination</li>
+<li>Deal facilitation support</li>
+</ul>
+</div>
+<div class="service">
+<h3>Party / Tour / TRP Organization</h3>
+<ul>
+<li>Event planning & coordination</li>
+<li>Tour & travel organization</li>
+<li>TRP & promotional activities</li>
+</ul>
+</div>
+</div>
+</section>
+<section id="contact">
+<h2>Contact Us</h2>
+<p>
+        📍 Location: Pune / Satara, Maharashtra<br>
+        📞 Phone: +91 9284959425/9527764355<br>
+        ✉ Email: trpsolutions@gmail.com
+</p>
+</section>
+<footer>
+<p>© 2026 TRP Solutions PVT.LTD. All Rights Reserved.</p>
+</footer>
+</body>
+</html>
